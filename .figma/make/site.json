@@ -1,0 +1,10 @@
+{
+  "description": "Manage commercial truck fleets, drivers, trips, fuel, maintenance and reports with role-based tools for fleet managers, drivers and maintenance officers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
